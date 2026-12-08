@@ -1,6 +1,7 @@
 ---
 title: "Observational constraints on climate sensitivity derived from the 1971-2017 global energy budget"
 collection: talks
+cv: false
 type: "Poster"
 header:
   teaser: posters/thumbnail_2022_pattern_effect_workshop_jo_1769077660132.png

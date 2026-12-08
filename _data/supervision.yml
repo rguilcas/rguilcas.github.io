@@ -1,0 +1,18 @@
+- year: 2026
+  students: ["Finn Aabakken"]
+  level: "Master's intern"
+  role: "Co-supervisor"
+  institution: "University of Bergen, Norway"
+  topic: "Link between ENSO and extreme rainfall in Europe"
+- year: 2025
+  students: ["Lisa Valette"]
+  level: "Master's intern"
+  role: "Co-supervisor"
+  institution: "University of Bergen, Norway"
+  topic: "Constraining European extreme rainfall projections"
+- year: 2022
+  students: ["Zoé Pelletier", "Matthias Hersent"]
+  level: "Master's interns"
+  role: "Supervisor"
+  institution: "LEGOS, CNRS, France"
+  topic: "Earth's energy budget; data analysis in Python"

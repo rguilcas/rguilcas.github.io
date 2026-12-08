@@ -6,6 +6,7 @@ permalink: /publication/2025-01-01-Climate-change-impacts-to-upwelling-and-shall
 date: 2025-01-01
 venue: 'Limnology and Oceanography'
 paperurl: '/files/publications/Limnology Oceanography - 2025 - Spring - Climate change impacts to upwelling and shallow reef nutrient sources across an.pdf'
+doi: '10.1002/lno.70172'
 citation: ' Danielle Spring,  Michael Fox,  JA Mattias Green,  Robin Guillaume-Castel,  Zoe Jacobs,  Ronan Roche,  John Turner,  Gareth Williams, &quot;Climate change impacts to upwelling and shallow reef nutrient sources across an oceanic archipelago.&quot; Limnology and Oceanography, 2025.'
 ---
 Upwelling delivers key nutritional and energetic subsidies to coral reef communities that affect the growth,

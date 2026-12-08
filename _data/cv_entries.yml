@@ -8,14 +8,24 @@ basics:
   summary: My research focuses on explainable machine learning for midlatitude extreme rainfall dynamics and Earth's energy budget.
 
 Experience:
-  - position: LEAD-AI Postdoctoral Fellow
+  - position: Postdoctoral Fellow (LEAD-AI, MSCA)
+    group: appointment
     company: University of Bergen
     location: Norway
     start_date: 2024
     end_date: Present
-    summary: Explainable machine learning for extreme rainfall dynamics.
+    summary: Explainable machine learning for extreme weather events dynamics.
     logo: logo_uib.png
+  - position: Visiting Postdoctoral Fellow
+    group: visit
+    company: Stanford University
+    location: CA, USA
+    start_date: 2026
+    end_date: 2026
+    summary: Explainable machine learning for extreme weather events dynamics.
+    logo: logo_stanford.png
   - position: Remote Researcher
+    group: visit
     company: King Abdullah University of Science and Technology
     location: Saudi Arabia
     start_date: 2025
@@ -23,6 +33,7 @@ Experience:
     summary: Understanding upwelling dynamics in the Red Sea.
     logo: logo_kaust.png
   - position: Visiting Researcher
+    group: visit
     company: Imperial College London
     location: UK
     start_date: 2024
@@ -30,6 +41,7 @@ Experience:
     summary: Collaborations on SST pattern effect and ENSO.
     logo: logo_imperial.png
   - position: Postdoctoral Researcher
+    group: appointment
     company: LEGOS, CNRS, Université de Toulouse
     location: France
     start_date: 2024
@@ -37,11 +49,15 @@ Experience:
     summary: Earth energy balance and the SST pattern effect.
     logo: logo_legos.png
   - position: Research Intern
+    group: visit
     company: Scottish Association for Marine Science
     location: Oban, Scotland
     start_date: 2019
     end_date: 2019
-    summary: Polar oceanography.
+    summary: |
+      Polar oceanography.
+
+      Thesis: Seasonal Variability of Atlantic Water Inflow in the Continental Shelf North of Svalbard Using Mooring Data.
     logo: logo_sams.png
 
 Education:
@@ -78,7 +94,7 @@ Awards:
     awarder: Bjerknes Center for Climate Research
     location: Norway
     date: 2026
-    summary: 450k NOK – Funding to develop a training programme for researchers.
+    summary: 450k NOK – Funding to develop a training programme for researchers at the Bjerknes Centre for Climate Research.
   - title: LEAD-AI Postdoctoral Fellowship – MSCA COFUND
     awarder: University of Bergen
     location: Norway
@@ -92,6 +108,12 @@ Awards:
 
 Service:
   - name: Manuscript reviewer
-    summary: Journal of Climate, Journal of Atmospheric Sciences, Journal of Geophysical Research, Weather and Climate Dynamics
+    summary: "Journal of Climate, Journal of Atmospheric Sciences, Journal of Geophysical Research: Atmospheres, Weather and Climate Dynamics"
   - name: Organizer
     summary: Bjerknes Centre for Climate Research weekly seminars
+
+Skills:
+  - name: Programming & tools
+    keywords: [Python, PyTorch, xarray, pandas, dask, matplotlib, Git]
+  - name: Languages
+    keywords: [French (native), English (fluent), Norwegian (basic)]

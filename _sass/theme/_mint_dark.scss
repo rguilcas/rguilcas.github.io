@@ -2,23 +2,23 @@
    MINT THEME - DARK VERSION
    ========================================================================== */
 /* Color codes used for the theme */
-$primary-color : #30e3ca;
-$background : #1a2421;
-$background-light : #243430;
-$background-lighter : #2e443f;
-$text : #e8f5f3;
-$text-muted : #b8d5d1;
-$link : #4effd9;
-$link-dark : #7cffdf;
-$link-light : #2bd4bd;
-$footer : #0f1614;
-$border : #2e443f;
-$border-light : #3d5950;
+$primary-color : #95d5b2;
+$background : #14201a;
+$background-light : #1c2b23;
+$background-lighter : #24372d;
+$text : #e6f1ea;
+$text-muted : #a9c2b3;
+$link : #95d5b2;
+$link-dark : #b7e4c7;
+$link-light : #74c69d;
+$footer : #0d1511;
+$border : #2b4034;
+$border-light : #3a5547;
 
 /* Color codes used for the site */
 $danger-color : #e74c3c;
-$info-color : #3abcb0;
-$notice-color : #30e3ca;
+$info-color : #74c69d;
+$notice-color : #95d5b2;
 $success-color : #2ecc71;
 $warning-color : #f39c12;
 
@@ -54,7 +54,7 @@ html[data-theme="dark"] {
   --global-success-color : #{$success-color};
   --global-warning-color : #{$warning-color};
   --global-danger-color : #{$danger-color};
-  --global-button-text-color: #1a2421;
+  --global-button-text-color: #14201a;
 
 }
 

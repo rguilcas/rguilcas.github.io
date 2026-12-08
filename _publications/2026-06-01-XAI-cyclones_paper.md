@@ -4,8 +4,9 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-06-01-XAI-cyclones_paper
 date: 2026-06-01
-venue: '(submitted)'
-# paperurl: '/files/publications/clim-JCLI-D-24-0229.1-1.pdf'
+venue: 'Weather and Climate Dynamics (under review)'
+status: submitted
+preprinturl: 'https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3362/'
 citation: 'Robin Guillaume-Castel, Camille Li and Stefan Sobolowski  &quot;Explainable AI shows that a neural network learns extratropical cyclones as predictors of heavy precipitation.&quot; (submitted)'
 ---
 Neural networks are increasingly used in weather and climate science, not only for prediction tasks but also for

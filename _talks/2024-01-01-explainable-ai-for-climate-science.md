@@ -1,6 +1,7 @@
 ---
 title: "Can a neural network learn about physics? Using Explainable AI to Understand Heavy Rainfall Predictions."
 collection: talks
+cv: false
 type: "Poster"
 header:
   teaser: posters/thumbnail_xai_climate.png

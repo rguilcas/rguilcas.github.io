@@ -4,7 +4,8 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-04-01-what-satellites-dont-see
 date: 2026-04-01
-venue: '(submitted)'
+venue: 'Limnology and Oceanography (under review)'
+status: submitted
 # paperurl: '/files/publications/clim-JCLI-D-24-0229.1-1.pdf'
 citation: 'Danielle L. Spring, Michael D. Fox, J. A. Mattias Green, Robin Guillaume-Castel, Ronan C. Roche, Laura E. Richardson, Gage Mele, Eesaa Harris, John R. Turner and Gareth J. Williams &quot;Scale-dependent upwelling dynamics on coral reefs: what satellites don’t see.&quot; (submitted)'
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Evaluating the physical realism of neural networks with object-based Explainable AI"
+title: "A convolutional network learns about the North Atlantic storm track to predict heavy rainfall in Western Norway"
 collection: talks
 type: "Poster"
 header:

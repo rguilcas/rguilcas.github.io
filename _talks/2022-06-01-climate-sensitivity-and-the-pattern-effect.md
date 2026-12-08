@@ -1,6 +1,7 @@
 ---
 title: "Climate sensitivity and the pattern effect"
 collection: talks
+cv: false
 type: "Poster"
 header:
   teaser: posters/thumbnail_2022_ens_lyon_cs_workshop_1769077628552.png

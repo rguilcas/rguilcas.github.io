@@ -1,10 +1,10 @@
 ---
-title: "(MScRes Thesis) El Niño-Induced Upwelling Variability in the Central Tropical Pacific Ocean"
+title: "El Niño-Induced Upwelling Variability in the Central Tropical Pacific Ocean"
 collection: publications
 category: thesis
 permalink: /publication/2020-01-01-MScRes-Thesis
 date: 2020-10-01
-venue: 'MSc Thesis'
+venue: 'MSc Thesis, Bangor University'
 paperurl: '/files/publications/El_Niño-Induced_Upwelling_Vari.pdf'
 citation: 'Robin Guillaume-Castel, &quot;El Niño-Induced Upwelling Variability in the Central Tropical Pacific Ocean.&quot; MScRes Thesis, 2020.'
 ---
