@@ -13,7 +13,6 @@ redirect_from:
 
   <div class="cv-section">
     <h1>{{ site.author.name }}</h1>
-    <p><a class="btn btn--info" href="{{ base_path }}/files/CV_Guillaume-Castel.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download full CV (PDF)</a></p>
   </div>
 
   <!-- Employment -->
