@@ -65,6 +65,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 jobs:
   deploy:
@@ -87,5 +88,7 @@ jobs:
         with:
           path: _site
       - name: Deploy to GitHub Pages 🚀
+        # Only deploy from main. Pull requests and other branches just build the site as a check.
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
         id: deployment
         uses: actions/deploy-pages@v4
