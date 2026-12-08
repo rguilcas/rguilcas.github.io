@@ -19,7 +19,7 @@
 
 
 
-<title>Welcome to my website! - Robin Guillaume-Castel</title>
+<title>Robin Guillaume-Castel - Robin Guillaume-Castel</title>
 
 
 
@@ -66,7 +66,7 @@
 <!-- Open Graph protocol data (https://ogp.me/), used by social media -->
 <meta property="og:locale" content="en-US">
 <meta property="og:site_name" content="Robin Guillaume-Castel"> 
-<meta property="og:title" content="Welcome to my website!">
+<meta property="og:title" content="Robin Guillaume-Castel">
 
 
 
@@ -93,6 +93,11 @@
 
 <!-- start custom head snippets -->
 
+<!-- Fonts: Fraunces (headings) + Inter (text) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="http://localhost:4000/assets/css/academicons.css"/>
 
@@ -103,7 +108,7 @@
 <link rel="icon" type="image/png" href="http://localhost:4000/images/favicon-192x192.png" sizes="192x192"/>
 <link rel="manifest" href="http://localhost:4000/images/manifest.json"/>
 <link rel="icon" href="/images/favicon.ico"/>
-<meta name="theme-color" content="#ffffff"/>
+<meta name="theme-color" content="#2d6a4f"/>
 
 <!-- end custom head snippets -->
 
@@ -188,231 +193,67 @@
 
 
 
+<div id="main" role="main">
+  <article class="splash" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Robin Guillaume-Castel">
+    
+    
+    
 
-
-<div id="main" role="main" >
-  
-
-
-  <div class="sidebar sticky">
-  
-
-
-
-<div itemscope itemtype="http://schema.org/Person">
-
-      <div class="author__avatar">
-            
-            <img src="http://localhost:4000/images/picture_profile.jpg" class="author__avatar" alt="Robin Guillaume-Castel"
-                  fetchpriority="high" />
-            
-      </div>
-
-      <div class="author__content">
-            <h3 class="author__name">Robin Guillaume-Castel</h3>
-            <div class="author__fellowship">MSCA LEAD-AI<br>Postdoctoral Fellow</div>
-            
-            
-
-
-      </div>
-
-      <div class="author__urls-wrapper">
-            <button class="btn btn--inverse">Follow</button>
-            <ul class="author__urls social-icons">
-                  <!-- Font Awesome icons / Biographic information  -->
-                  
-                  <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right"
-                              aria-hidden="true"></i>Bergen, Norway</li>
-                  
-                  
-                  <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right"
-                              aria-hidden="true"></i>University of Bergen</li>
-                  
-                  
-                  
-                  <li><a href="mailto:robin.guillaume-castel@uib.no"><i class="fas fa-fw fa-envelope icon-pad-right"
-                                    aria-hidden="true"></i>Email</a></li>
-                  
-
-                  <!-- Font Awesome and Academicons icons / Academic websites -->
-                  
-                  
-                  
-                  <li><a href="https://scholar.google.com/citations?user=7jY5BzcAAAAJ&hl=en"><i
-                                    class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google
-                              Scholar</a></li>
-                  
-                  
-                  
-                  
-                  <li><a href="https://orcid.org/0000-0003-3615-8195"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-
-                  <!-- Font Awesome icons / Repositories and software development -->
-                  
-                  
-                  
-                  
-                  <li><a href="https://github.com/rguilcas"><i class="fab fa-fw fa-github icon-pad-right"
-                                    aria-hidden="true"></i>GitHub</a></li>
-                  
-                  
-                  
-
-                  <!-- Font Awesome icons / Social media -->
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-            </ul>
-      </div>
-</div>
-  
+    <section class="page__content" itemprop="text">
+      <section class="home-hero">
+  <img class="home-hero__photo" src="/images/picture_profile.jpg" alt="Robin Guillaume-Castel" fetchpriority="high" />
+  <div class="home-hero__text">
+    <h1>Robin Guillaume-Castel</h1>
+    <p class="home-hero__role">MSCA LEAD-AI, Postdoctoral Fellow &middot; University of Bergen, Bergen, Norway</p>
+    <p>
+      I study how climate extremes work and how far we can trust the machine-learning models used to predict them.
+      My current research uses explainable AI to test whether neural networks capture physically meaningful processes behind
+      midlatitude extreme rainfall, with the aim of building confidence in their use for future climate projections.
+      I also work on the Earth's global energy budget and the SST pattern effect, and on upwelling dynamics in tropical coral reefs.
+    </p>
+    <ul class="home-hero__links">
+      <li><a href="mailto:robin.guillaume-castel@uib.no"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=7jY5BzcAAAAJ&amp;hl=en"><i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0003-3615-8195"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> ORCID</a></li>
+      <li><a href="https://github.com/rguilcas"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+    </ul>
   </div>
+</section>
 
+<nav class="home-cards" aria-label="Site sections">
+  <a class="home-card" href="/publications/"><i class="fas fa-book-open" aria-hidden="true"></i><span class="home-card__title">Publications</span><span class="home-card__desc">Papers and theses</span></a>
+  <a class="home-card" href="/talks/"><i class="fas fa-chalkboard-user" aria-hidden="true"></i><span class="home-card__title">Talks</span><span class="home-card__desc">Conference and seminar talks</span></a>
+  <a class="home-card" href="/posters/"><i class="fas fa-image" aria-hidden="true"></i><span class="home-card__title">Posters</span><span class="home-card__desc">Poster gallery</span></a>
+  <a class="home-card" href="/teaching/"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span class="home-card__title">Teaching</span><span class="home-card__desc">Courses and course material</span></a>
+  <a class="home-card" href="/cv/"><i class="fas fa-file-lines" aria-hidden="true"></i><span class="home-card__title">CV</span><span class="home-card__desc">Education and experience</span></a>
+</nav>
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-    
-    <meta itemprop="headline" content="Welcome to my website!">
-    
-    
-    
+<section class="home-news">
+  <h2>Latest news</h2>
+  <ul>
+  
+    <li><span class="home-news__date">November 2026</span> This September I joined the Department of Earth System Science at Stanford University (Doerr School of Sustainability) for a seven-month research stay, hosted by Noah Diffenbaugh and his group. I am using explainable AI to investigate what state-of-the-art AI weather models can teach us about the mechanisms behind extreme weather events. Many thanks to LEAD AI UiB and the Geophysical Institute for funding this (<a href="https://www.linkedin.com/feed/update/urn:li:activity:7526341726643539969/">LinkedIn post</a>).
+</li>
+  
+    <li><span class="home-news__date">June 2026</span> I submitted my first postdoc paper on a neural network that learns about cyclones to predict heavy rainfall, investigated with explainable AI (<a href="https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3362/#discussion">preprint</a>).
+</li>
+  
+    <li><span class="home-news__date">May 2026</span> I presented my work on assessing the physical realism of neural networks at the EGU General Assembly 2026 in Vienna (<a href="https://meetingorganizer.copernicus.org/EGU26/EGU26-4957.html">abstract</a>).
+</li>
+  
+  </ul>
+  <p><a href="/news/">All news &rarr;</a></p>
+</section>
 
-    <div class="page__inner-wrap">
-      
-      <header>
-        <h1 class="page__title" itemprop="headline">Welcome to my website!
-</h1>
-        
-        
-
-        
-      </header>
-      
-
-      <section class="page__content" itemprop="text">
-        <div class="welcome__logos" style="display: flex; align-items: center; gap: 30px; margin-top: 20px; margin-bottom: 3.5em; flex-wrap: wrap;">
-  <a href="https://www4.uib.no/en/find-employees/Robin.Guillaume-Castel" target="_blank">
-    <img src="/images/UiB_Positiv2linjer.png" alt="University of Bergen" style="height: 50px;" />
-  </a>
-  <a href="https://bjerknes.uib.no/en/researchers/robin-guillaume-castel" target="_blank">
-    <img src="/images/Ny_BCCR_logo_Liggande_grøn.svg" alt="Bjerknes Centre for Climate Research" style="height: 45px;" />
-  </a>
-  <a href="https://www.uib.no/leadai" target="_blank">
-    <img src="/images/Lead_AI_logo_Lead_AI_logo_color.svg" alt="LEAD-AI" style="height: 50px;" />
-  </a>
-</div>
-
-<p>I am a <strong>postdoctoral fellow</strong> at UiB.</p>
-
-<h1 id="research-interests">Research Interests</h1>
-<p><span class="keyword-pill primary">Deep Learning</span>
-<span class="keyword-pill primary">Explainable AI</span>
-<span class="keyword-pill primary">Heavy Rainfall</span>
-<span class="keyword-pill primary">Large-Scale Atmospheric Dynamics</span><br />
-<span class="keyword-pill">Earth Energy Budget</span>
-<span class="keyword-pill">SST Pattern Effects</span>
-<span class="keyword-pill">Upwelling Dynamics in Tropical Coral Reefs</span>
-<span class="keyword-pill">Large-Scale Data Analysis</span>
-<span class="keyword-pill">Data Visualization</span></p>
-
-<p>My current research focuses on explainable machine learning for midlatitude extreme rainfall dynamics. I investigate whether neural networks can capture physically interpretable processes, with the goal of improving understanding of high-impact climate events and increasing confidence in their use for future climate projections.
-I also study the Earth’s global energy budget and the SST pattern effect, as well as upwelling dynamics in tropical coral reef ecosystems.</p>
-
-<!-- 
-
-**`Explainable AI`**
-
-`Heavy rainfall``Large-scale atmospheric dynamics`   
-`Earth energy budget``SST Pattern effect`    
-`Tropical coral reefs``Upwelling dynamics`  
-`Deep Learning``Large-scale data analysis``Data visualisation`  
-
-**`Deep Learning`**  **`Explainable AI`**  **`Heavy Rainfall`**  
-`Large-Scale Atmospheric Dynamics`  `Earth Energy Budget`  
-`SST Pattern Effects`  `Upwelling Dynamics`  
-`Tropical Coral Reefs`  `Large-Scale Data Analysis`  `Data Visualization`
-
-**Deep Learning**  **Explainable AI**  **Heavy Rainfall**  
-Large-Scale Atmospheric Dynamics  Earth Energy Budget  
-SST Pattern Effects  Upwelling Dynamics  
-Tropical Coral Reefs  Large-Scale Data Analysis  Data Visualization
-
- -->
-
-<h1 id="news">News</h1>
-
-<ul>
-  <li>
-    <p>January 2026 - Our proposal for the BCCR training programme in ML got funded! More to come later.</p>
-  </li>
-  <li>
-    <p>January 2025 - <a href="https://bjerknes.uib.no/en/news/vi-ma-forsta-den-svarte-ki-boksen">Interview at the Bjerknes Centre for Climate Research</a></p>
-  </li>
-</ul>
-
-
-        
-
-        
-      </section>
-
-      <footer class="page__meta">
-        
-        
-
-
-
-
-      </footer>
-
-      
-
-      
-
-
-    </div>
-
-    
+    </section>
   </article>
-
-  
-  
 </div>
+
 
     <div class="page__footer">
       <footer>
         <!-- start custom footer snippets -->
-
-<a href="/sitemap/">Sitemap</a>
 
 <!-- Support for MatJax -->
 <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -429,26 +270,8 @@ Tropical Coral Reefs  Large-Scale Data Analysis  Data Visualization
 
         
 
-
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    
-      <li><strong>Follow:</strong></li>
-    
-    
-      <li><a href="https://github.com/rguilcas"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    
-    
-    
-    <li><a href="http://localhost:4000/feed.xml"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
-    
-  </ul>
-</div>
-
-
 <div class="page__footer-copyright">
-  &copy; 2026 Robin Guillaume-Castel, Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
-  Site last updated 2026-02-22
+  &copy; 2026 Robin Guillaume-Castel &middot; Built with <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> and <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>
 </div>
 
       </footer>

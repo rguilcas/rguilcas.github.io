@@ -1,0 +1,37 @@
+{% comment %}
+  Compact publication row. Params: post, show_year (true/false), year_label (optional override)
+{% endcomment %}
+{% assign parts = post.citation | replace: '"', '&quot;' | split: '&quot;' %}
+{% assign authors = parts[0] | strip | replace_first: "'", "" | strip | replace: ", ,", "," | replace: "  ", " " %}
+{% assign alen = authors | size | minus: 1 %}
+{% assign alast = authors | slice: alen %}
+{% if alast == "," or alast == "." %}{% assign authors = authors | slice: 0, alen %}{% endif %}
+{% assign authors = authors | replace: "Robin Guillaume-Castel", "<strong class='pub-me'>Robin Guillaume-Castel</strong>" %}
+{% if include.year_label %}{% assign ylabel = include.year_label %}{% else %}{% assign ylabel = post.date | date: "%Y" %}{% endif %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+
+{% if post.doi %}{% assign target = post.doi | prepend: "https://doi.org/" %}{% assign title_kind = "doi" %}
+{% elsif post.paperurl %}{% assign target = post.paperurl %}{% assign title_kind = "pdf" %}
+{% elsif post.preprinturl %}{% assign target = post.preprinturl %}{% assign title_kind = "preprint" %}
+{% else %}{% assign target = "" %}{% assign title_kind = "" %}{% endif %}
+{% assign body = post.content | strip_html | strip %}
+{% if body.size > 120 or post.category == "thesis" or post.category == "outreach" %}{% assign has_abstract = true %}{% else %}{% assign has_abstract = false %}{% endif %}
+
+<div class="pub-row">
+  <div class="pub-row__year">{% if include.show_year %}{{ ylabel }}{% endif %}</div>
+  <div class="pub-row__main">
+    {% if target != "" %}<a class="pub-row__title" href="{{ target }}" target="_blank" rel="noopener">{{ title }}</a>{% else %}<span class="pub-row__title">{{ title }}</span>{% endif %}
+    {% if authors != "" %}<div class="pub-row__authors">{{ authors }}</div>{% endif %}
+    <div class="pub-row__venue"><i>{{ post.venue }}</i></div>
+    <div class="pub-row__links">
+      {% if post.paperurl and title_kind != "pdf" %}<a href="{{ post.paperurl }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>{% endif %}
+      {% if post.preprinturl and title_kind != "preprint" %}<a href="{{ post.preprinturl }}" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> Preprint</a>{% endif %}
+    </div>
+    {% if has_abstract %}
+    <details class="pub-row__abstract">
+      <summary>Abstract</summary>
+      <div class="pub-row__abstract-body">{{ post.content }}</div>
+    </details>
+    {% endif %}
+  </div>
+</div>

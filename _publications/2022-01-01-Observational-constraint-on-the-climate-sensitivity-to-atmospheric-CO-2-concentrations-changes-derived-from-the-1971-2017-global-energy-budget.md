@@ -6,6 +6,7 @@ permalink: /publication/2022-01-01-Observational-constraint-on-the-climate-sensi
 date: 2022-01-01
 venue: 'Journal of Climate'
 paperurl: '/files/publications/clim-JCLI-D-21-0565.1.pdf'
+doi: '10.1175/JCLI-D-21-0565.1'
 citation: ' Jonathan Chenal,  Benoit Meyssignac,  Aurélien Ribes,  Robin Guillaume-Castel, &quot;Observational constraint on the climate sensitivity to atmospheric CO 2 concentrations changes derived from the 1971--2017 global energy budget.&quot; Journal of Climate, 2022.'
 ---
 

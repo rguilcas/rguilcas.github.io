@@ -73,6 +73,7 @@
         {% endif %}
 
         <div style="margin-top: 10px;">
+          {% if post.preprinturl %}<a href="{{ post.preprinturl }}" target="_blank" class="btn--research">Preprint</a>{% endif %}
           {% if post.citation and post.slidesurl and post.bibtexurl %}
           <a href="{{ post.slidesurl }}" class="btn--research">Slides</a> <a href="{{ post.bibtexurl }}"
             class="btn--research">Bibtex</a>

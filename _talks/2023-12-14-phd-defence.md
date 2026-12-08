@@ -1,6 +1,7 @@
 ---
 title: "PhD Defence: Influence of the sea surface temperature pattern effect on the global energy budget and on global warming"
 collection: talks
+cv: false
 type: "Talk"
 permalink: /talks/2023-12-14-phd-defence
 venue: "Université de Toulouse III - Paul Sabatier"

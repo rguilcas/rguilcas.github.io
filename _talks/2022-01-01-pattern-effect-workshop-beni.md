@@ -1,6 +1,7 @@
 ---
 title: "Inconsistancy in the calculation of the time dependent climate feedback parameter."
 collection: talks
+cv: false
 type: "Poster"
 header:
   teaser: posters/thumbnail_2022_pattern_effect_workshop_beni_1769077643182.png
